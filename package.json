@@ -1,0 +1,27 @@
+{
+  "name": "ocha-language",
+  "version": "1.0.0",
+  "description": "お抹茶 - 日本語プログラミング言語",
+  "main": "dist/ocha-interpreter.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node",
+    "test": "npx ts-node test-samples.ts",
+    "test:bash": "./test-all-samples.sh",
+    "test:quick": "./test-all-samples.sh",
+    "ocha": "ts-node cli.ts"
+  },
+  "keywords": [
+    "japanese",
+    "programming-language",
+    "interpreter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.19.21",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "type": "commonjs"
+}
